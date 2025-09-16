@@ -16,7 +16,7 @@
 
 * Raw data should be in `Data/Raw`
 * `Data/Raw` should contain only **folders**, not actual data sheets
-* subfolders of `Data/Raw` should be named by source. For instance `Data/Raw/Archivio-TIM`
+* subfolders of `Data/Raw` should be named by source. For instance `Data/Raw/Archivio-TIM`. (Currently it's a mess and needs to be cleaned up)
 * The **only** exception to the subfolders rule is a sheet called `INDEX` which sits at `Data/Raw` and contains the index sheet of where which raw data file can be found. 
 * Unless there is a logically sound reason to compress files into a zip archive, don't do so. Photos, for example, are much easier to handle if they are uncompressed. We will reconsider once we reach a storage space limit.
 
